@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 92" role="img" aria-labelledby="title desc">
+  <title id="title">Tipper truck</title>
+  <desc id="desc">Construction tipper truck with raised cargo body</desc>
+  <rect width="140" height="92" rx="12" fill="#fff7ed"/>
+  <path d="M18 53h67l-8-27H27z" fill="#f3b521"/>
+  <path d="M78 43h31l13 15v10H78z" fill="#f59e0b"/>
+  <path d="M90 48h15l8 9H90z" fill="#0f243f"/>
+  <path d="M17 55h104v13H17z" fill="#f15a24"/>
+  <path d="M25 27l51-9 9 35H18z" fill="#f3b521"/>
+  <path d="M25 27l51-9 9 35" fill="none" stroke="#07172d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="39" cy="69" r="12" fill="#07172d"/>
+  <circle cx="39" cy="69" r="6" fill="#cbd5e1"/>
+  <circle cx="96" cy="69" r="12" fill="#07172d"/>
+  <circle cx="96" cy="69" r="6" fill="#cbd5e1"/>
+  <path d="M17 68h108" stroke="#07172d" stroke-width="4" stroke-linecap="round"/>
+</svg>

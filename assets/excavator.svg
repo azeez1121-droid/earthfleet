@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 92" role="img" aria-labelledby="title desc">
+  <title id="title">Hydraulic excavator</title>
+  <desc id="desc">Crawler excavator with digging bucket</desc>
+  <rect width="140" height="92" rx="12" fill="#fff7ed"/>
+  <path d="M28 62h68l8-13-13-17H48L30 45z" fill="#f3b521"/>
+  <path d="M49 37h28l15 24H39z" fill="#f59e0b"/>
+  <path d="M54 41h18l10 16H45z" fill="#0f243f"/>
+  <path d="M81 33l25-18 8 5-27 27z" fill="#f3b521"/>
+  <path d="M109 18l18 20-6 7-18-21z" fill="#f59e0b"/>
+  <path d="M122 43l12 6-4 12-13-5z" fill="#0f243f"/>
+  <rect x="18" y="64" width="88" height="15" rx="8" fill="#07172d"/>
+  <path d="M27 72h70" stroke="#64748b" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 6"/>
+  <circle cx="38" cy="71" r="5" fill="#cbd5e1"/>
+  <circle cx="86" cy="71" r="5" fill="#cbd5e1"/>
+  <path d="M79 34l28-20 9 6m-12 4 18 20-7 11 16 7" fill="none" stroke="#07172d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

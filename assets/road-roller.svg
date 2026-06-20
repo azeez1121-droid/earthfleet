@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 92" role="img" aria-labelledby="title desc">
+  <title id="title">Road roller</title>
+  <desc id="desc">Road roller with large front drum</desc>
+  <rect width="140" height="92" rx="12" fill="#fff7ed"/>
+  <path d="M56 62h55l-4-24H78L64 49H51z" fill="#f3b521"/>
+  <path d="M79 33h21l7 29H66z" fill="#f59e0b"/>
+  <path d="M83 38h12l4 18H73z" fill="#0f243f"/>
+  <circle cx="41" cy="65" r="24" fill="#07172d"/>
+  <circle cx="41" cy="65" r="17" fill="#cbd5e1"/>
+  <circle cx="41" cy="65" r="8" fill="#94a3b8"/>
+  <circle cx="99" cy="68" r="12" fill="#07172d"/>
+  <circle cx="99" cy="68" r="6" fill="#cbd5e1"/>
+  <path d="M20 73h102" stroke="#07172d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 63l-16-14" stroke="#07172d" stroke-width="4" stroke-linecap="round"/>
+</svg>

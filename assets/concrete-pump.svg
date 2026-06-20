@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 92" role="img" aria-labelledby="title desc">
+  <title id="title">Concrete pump</title>
+  <desc id="desc">Concrete pump truck with folded boom</desc>
+  <rect width="140" height="92" rx="12" fill="#fff7ed"/>
+  <path d="M17 55h74l8-18H75L63 47H28z" fill="#f3b521"/>
+  <path d="M31 40h28l11 16H25z" fill="#f59e0b"/>
+  <path d="M37 44h17l6 9H31z" fill="#0f243f"/>
+  <path d="M78 38l20-18 19 10-15 14 17 10" fill="none" stroke="#f3b521" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 38l20-18 19 10-15 14 17 10" fill="none" stroke="#07172d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="15" y="62" width="102" height="11" rx="6" fill="#07172d"/>
+  <circle cx="35" cy="70" r="11" fill="#07172d"/>
+  <circle cx="35" cy="70" r="5" fill="#cbd5e1"/>
+  <circle cx="87" cy="70" r="11" fill="#07172d"/>
+  <circle cx="87" cy="70" r="5" fill="#cbd5e1"/>
+  <path d="M103 55l13 9h13" stroke="#f15a24" stroke-width="5" stroke-linecap="round"/>
+</svg>

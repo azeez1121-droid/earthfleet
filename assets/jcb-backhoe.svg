@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 92" role="img" aria-labelledby="title desc">
+  <title id="title">JCB backhoe loader</title>
+  <desc id="desc">Yellow backhoe loader with front bucket and rear arm</desc>
+  <rect width="140" height="92" rx="12" fill="#fff7ed"/>
+  <path d="M19 65h74l7-28H47l-12 12H21z" fill="#f3b521"/>
+  <path d="M47 37h24l10 28H36z" fill="#f59e0b"/>
+  <path d="M52 41h15l6 17H44z" fill="#0f243f"/>
+  <path d="M78 38h18l12 20h-17z" fill="#f15a24"/>
+  <path d="M93 36l20-18 5 5-19 19z" fill="#f3b521"/>
+  <path d="M115 20l11 7-8 21-8-4 5-12-6-4z" fill="#f59e0b"/>
+  <path d="M18 59l-13 8 31 4 5-10z" fill="#0f243f"/>
+  <path d="M88 65l29 1 13 10H91z" fill="#0f243f"/>
+  <circle cx="38" cy="68" r="13" fill="#07172d"/>
+  <circle cx="38" cy="68" r="6" fill="#cbd5e1"/>
+  <circle cx="80" cy="68" r="17" fill="#07172d"/>
+  <circle cx="80" cy="68" r="8" fill="#cbd5e1"/>
+  <path d="M17 65h99" stroke="#07172d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M92 38l23-21m-1 10 11 7-7 18" fill="none" stroke="#07172d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

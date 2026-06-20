@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EarthFleet Heavy Equipment Booking</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="EarthFleet home">
+          <span class="brand-mini brand-logo-tile" aria-hidden="true">
+            <img src="assets/earthfleet-brand.png" alt="" />
+          </span>
+          <span>
+            <strong>EarthFleet</strong>
+            <small>Heavy Equipment Network</small>
+          </span>
+        </a>
+
+        <nav class="view-tabs" aria-label="Workspace">
+          <button class="tab-button active" data-view="book">Book</button>
+          <button class="tab-button" data-view="track">Track</button>
+          <button class="tab-button" data-view="fleet">Fleet</button>
+        </nav>
+
+        <div class="ops-chip" aria-label="Current dispatch status">
+          <span class="status-dot"></span>
+          <span>18 machines online</span>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="booking-panel" aria-labelledby="booking-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Construction site booking</p>
+              <h1 id="booking-title">Request JCB and heavy machinery</h1>
+            </div>
+            <span class="service-badge">24x7 dispatch</span>
+          </div>
+
+          <div class="quick-stats" aria-label="Platform summary">
+            <div>
+              <strong>34 min</strong>
+              <span>avg. arrival</span>
+            </div>
+            <div>
+              <strong>128</strong>
+              <span>verified partners</span>
+            </div>
+            <div>
+              <strong>4.8</strong>
+              <span>operator rating</span>
+            </div>
+          </div>
+
+          <form id="booking-form" class="booking-form">
+            <fieldset>
+              <legend>Equipment</legend>
+              <div id="equipment-grid" class="equipment-grid"></div>
+            </fieldset>
+
+            <div class="form-grid">
+              <label>
+                Project city
+                <select id="city">
+                  <option>Hyderabad</option>
+                  <option>Bengaluru</option>
+                  <option>Chennai</option>
+                  <option>Pune</option>
+                  <option>Vijayawada</option>
+                </select>
+              </label>
+
+              <label>
+                Work type
+                <select id="work-type">
+                  <option value="earthwork">Earthwork and digging</option>
+                  <option value="material">Material movement</option>
+                  <option value="roadwork">Roadwork and leveling</option>
+                  <option value="lifting">Lifting and erection</option>
+                </select>
+              </label>
+
+              <label class="wide">
+                Site address
+                <input id="site-address" type="text" value="Gachibowli construction site, Phase 2" />
+              </label>
+
+              <label>
+                Start date
+                <input id="start-date" type="date" />
+              </label>
+
+              <label>
+                Start time
+                <input id="start-time" type="time" value="09:00" />
+              </label>
+
+              <label>
+                Duration
+                <span class="range-row">
+                  <input id="duration" type="range" min="2" max="12" step="1" value="6" />
+                  <strong><span id="duration-value">6</span> hr</strong>
+                </span>
+              </label>
+
+              <label>
+                Yard distance
+                <span class="range-row">
+                  <input id="distance" type="range" min="2" max="60" step="1" value="18" />
+                  <strong><span id="distance-value">18</span> km</strong>
+                </span>
+              </label>
+            </div>
+
+            <div class="estimate-box" aria-live="polite">
+              <div>
+                <span>Estimated total</span>
+                <strong id="estimate-total">Rs. 0</strong>
+              </div>
+              <dl id="estimate-lines"></dl>
+            </div>
+
+            <div class="action-row">
+              <button class="primary-action" type="submit">
+                <span aria-hidden="true">+</span>
+                Request equipment
+              </button>
+              <button class="secondary-action" type="button" id="nearest-btn">Find nearest operator</button>
+            </div>
+          </form>
+        </section>
+
+        <aside class="dispatch-panel" aria-labelledby="dispatch-title">
+          <div class="brand-card" aria-label="EarthFleet brand panel">
+            <div class="brand-skyline" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="brand-arcs" aria-hidden="true">
+              <span class="arc-orange"></span>
+              <span class="arc-green"></span>
+              <span class="arc-gear"></span>
+            </div>
+            <div class="brand-machines" aria-hidden="true">
+              <img src="assets/excavator.svg" alt="" />
+              <img src="assets/jcb-backhoe.svg" alt="" />
+              <img src="assets/mobile-crane.svg" alt="" />
+              <img src="assets/tipper-truck.svg" alt="" />
+            </div>
+            <div class="brand-copy">
+              <p>Strong equipment</p>
+              <strong>Earth<span>Fleet</span></strong>
+              <small>India's heavy equipment network</small>
+            </div>
+            <div class="brand-points" aria-label="Platform highlights">
+              <span>Book easy</span>
+              <span>Track live</span>
+              <span>Trusted partners</span>
+              <span>Support 24x7</span>
+            </div>
+            <p class="brand-tagline">Desh ka nirman, hamara abhimaan.</p>
+          </div>
+
+          <section class="active-card">
+            <div class="panel-heading compact">
+              <div>
+                <p class="eyebrow">Live booking</p>
+                <h2 id="dispatch-title">EF-2048</h2>
+              </div>
+              <span class="live-pill">En route</span>
+            </div>
+
+            <div class="machine-summary">
+              <div class="machine-icon">
+                <img id="active-image" src="assets/jcb-backhoe.svg" alt="" />
+              </div>
+              <div>
+                <strong id="active-machine">JCB Backhoe Loader</strong>
+                <span id="active-operator">Operator: Ramesh K.</span>
+              </div>
+            </div>
+
+            <div class="route-card">
+              <div class="route-node done"></div>
+              <div>
+                <strong>Partner yard</strong>
+                <span>Kukatpally equipment hub</span>
+              </div>
+              <div class="route-node active"></div>
+              <div>
+                <strong>On the way</strong>
+                <span id="active-eta">ETA 26 min</span>
+              </div>
+              <div class="route-node"></div>
+              <div>
+                <strong>Site check-in</strong>
+                <span>OTP and meter reading required</span>
+              </div>
+            </div>
+
+            <div class="map-strip" aria-label="Live route preview">
+              <span class="map-road road-a"></span>
+              <span class="map-road road-b"></span>
+              <span class="map-pin yard">Y</span>
+              <span class="map-pin site">S</span>
+              <span class="map-unit">EF</span>
+            </div>
+          </section>
+
+          <section class="mini-panel">
+            <div class="section-title">
+              <h2>Partner queue</h2>
+              <button id="refresh-fleet" class="icon-button" type="button" aria-label="Refresh partner queue">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M20 12a8 8 0 0 1-13.66 5.66" />
+                  <path d="M4 12A8 8 0 0 1 17.66 6.34" />
+                  <path d="M18 2v5h-5" />
+                  <path d="M6 22v-5h5" />
+                </svg>
+              </button>
+            </div>
+            <div id="partner-list" class="partner-list"></div>
+          </section>
+        </aside>
+
+        <section class="fleet-panel" aria-labelledby="fleet-title">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">Availability</p>
+              <h2 id="fleet-title">Equipment categories</h2>
+            </div>
+            <span id="selected-rate" class="rate-chip">Rs. 1,250/hr</span>
+          </div>
+          <div id="fleet-cards" class="fleet-cards"></div>
+        </section>
+
+        <section class="history-panel" aria-labelledby="history-title">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">Operations</p>
+              <h2 id="history-title">Recent bookings</h2>
+            </div>
+            <span class="rate-chip">Today</span>
+          </div>
+          <div id="booking-history" class="booking-history"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
